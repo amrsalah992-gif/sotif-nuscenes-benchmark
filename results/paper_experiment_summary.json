@@ -1,0 +1,278 @@
+{
+  "dataset": {
+    "name": "nuScenes mini",
+    "n_samples": 34149,
+    "n_features_kinematic": 9,
+    "n_features_full": 15,
+    "n_nominal_train": 7102
+  },
+  "coverage_metrics": {
+    "sscr": 1.0,
+    "tcd": 0.01590090485812176,
+    "ecdi": 0.5919288292140484,
+    "obc": 0.75,
+    "odd_boundaries_observed": {
+      "night": true,
+      "rain": true,
+      "construction": true,
+      "highway_speed": false
+    },
+    "label_distribution": {
+      "unknown_safe": 26504,
+      "nominal": 7102,
+      "unknown_unsafe": 520,
+      "known_unsafe": 23
+    }
+  },
+  "model_results_full_features": {
+    "Isolation Forest": {
+      "auc_roc": 0.8536108702461334,
+      "precision": 0.9538940405939952,
+      "recall": 0.5438680814877805,
+      "f1": 0.6927568993124235,
+      "accuracy": 0.6179097484552989,
+      "confusion_matrix": [
+        [
+          6391,
+          711
+        ],
+        [
+          12337,
+          14710
+        ]
+      ]
+    },
+    "One-Class SVM": {
+      "auc_roc": 0.8663646530294373,
+      "precision": 0.9778398510242086,
+      "recall": 0.5824305837985728,
+      "f1": 0.7300322079847997,
+      "accuracy": 0.6588187062578699,
+      "confusion_matrix": [
+        [
+          6745,
+          357
+        ],
+        [
+          11294,
+          15753
+        ]
+      ]
+    },
+    "LOF": {
+      "auc_roc": 0.9356691242963622,
+      "precision": 0.9732039830761998,
+      "recall": 0.8419418050061005,
+      "f1": 0.9028267850771121,
+      "accuracy": 0.8564526047614864,
+      "confusion_matrix": [
+        [
+          6475,
+          627
+        ],
+        [
+          4275,
+          22772
+        ]
+      ]
+    }
+  },
+  "model_results_kinematic_only": {
+    "Isolation Forest": {
+      "auc_roc": 0.9146481686389714,
+      "precision": 0.9667165995693288,
+      "recall": 0.7635227566828114,
+      "f1": 0.8531884566919374,
+      "accuracy": 0.7918826319950804,
+      "confusion_matrix": [
+        [
+          6391,
+          711
+        ],
+        [
+          6396,
+          20651
+        ]
+      ]
+    },
+    "One-Class SVM": {
+      "auc_roc": 0.8899403051086108,
+      "precision": 0.9806357127359514,
+      "recall": 0.6684290309461308,
+      "f1": 0.7949783435569333,
+      "accuracy": 0.726931974581979,
+      "confusion_matrix": [
+        [
+          6745,
+          357
+        ],
+        [
+          8968,
+          18079
+        ]
+      ]
+    },
+    "LOF": {
+      "auc_roc": 0.9614047184070426,
+      "precision": 0.9752185419841206,
+      "recall": 0.8991755092986283,
+      "f1": 0.9356545157256901,
+      "accuracy": 0.9020469120618466,
+      "confusion_matrix": [
+        [
+          6484,
+          618
+        ],
+        [
+          2727,
+          24320
+        ]
+      ]
+    }
+  },
+  "feature_ablation_one_class_svm": {
+    "kinematic_auc": 0.8899403051086108,
+    "full_auc": 0.8663646530294373
+  },
+  "score_stats_one_class_svm": {
+    "known_unsafe": {
+      "mean": -22.066483430750907,
+      "std": 6.047354485956033
+    },
+    "nominal": {
+      "mean": -30.23108767225445,
+      "std": 3.715106147466625
+    },
+    "unknown_safe": {
+      "mean": -22.465926863485283,
+      "std": 6.780622757468333
+    },
+    "unknown_unsafe": {
+      "mean": -15.979984145003636,
+      "std": 5.689712607103911
+    }
+  },
+  "random_half_dataset_baseline_ocsvm": {
+    "runs": [
+      {
+        "seed": 0,
+        "n_train": 202,
+        "auc_roc": 0.38755712921561275,
+        "f1": 0.27505966587112174
+      },
+      {
+        "seed": 1,
+        "n_train": 202,
+        "auc_roc": 0.357120765310054,
+        "f1": 0.2819211706396035
+      },
+      {
+        "seed": 2,
+        "n_train": 202,
+        "auc_roc": 0.4353299668796238,
+        "f1": 0.26430157872621407
+      },
+      {
+        "seed": 3,
+        "n_train": 202,
+        "auc_roc": 0.41187077717181764,
+        "f1": 0.2985893879478251
+      },
+      {
+        "seed": 4,
+        "n_train": 202,
+        "auc_roc": 0.3637466313970996,
+        "f1": 0.29395973154362415
+      },
+      {
+        "seed": 5,
+        "n_train": 202,
+        "auc_roc": 0.4682143207912524,
+        "f1": 0.3466299862448418
+      },
+      {
+        "seed": 6,
+        "n_train": 202,
+        "auc_roc": 0.3661339668464306,
+        "f1": 0.3080091665941461
+      },
+      {
+        "seed": 7,
+        "n_train": 202,
+        "auc_roc": 0.4602229072400092,
+        "f1": 0.32269482626393725
+      },
+      {
+        "seed": 8,
+        "n_train": 202,
+        "auc_roc": 0.38569710473118346,
+        "f1": 0.29074090336933933
+      },
+      {
+        "seed": 9,
+        "n_train": 202,
+        "auc_roc": 0.4127991807745993,
+        "f1": 0.26126508581478564
+      }
+    ],
+    "auc_mean": 0.40486927503576825,
+    "auc_std": 0.03775589518635441,
+    "f1_mean": 0.2943171503015439
+  },
+  "synthetic_edge_case_augmentation": {
+    "n_synthetic_samples": 250,
+    "scenario_types": {
+      "dense_traffic": 50,
+      "sudden_pedestrian": 50,
+      "complex_interaction": 50,
+      "adverse_weather": 50,
+      "odd_boundary": 50
+    },
+    "synthetic_anomaly_detection_rate": 0.988,
+    "synthetic_score_mean": -12.090084969365272,
+    "nuscenes_nominal_score_mean": -30.23108767225445,
+    "combined_tcd_with_synthetic_edge_cases": 0.02305299572661996,
+    "nuscenes_only_tcd": 0.01590090485812176
+  },
+  "expert_label_audit": {
+    "n_audit_samples": 15,
+    "cohens_kappa": 0.7,
+    "n_disagreements": 3,
+    "nominal_relabeled_to_unknown_safe": 3
+  },
+  "risk_scoring": {
+    "pearson_r_anomaly_vs_risk": 0.016445613621027307,
+    "by_label": {
+      "known_unsafe": {
+        "mean": -31.202660779433156,
+        "std": 22.206051808141257,
+        "min": -58.96514280928023,
+        "max": -4.972606588717246
+      },
+      "nominal": {
+        "mean": -6.256700730533217,
+        "std": 6.7037599399709435,
+        "min": -90.95194352352371,
+        "max": -0.1371381721533761
+      },
+      "unknown_safe": {
+        "mean": -13.498079040328049,
+        "std": 9.349537180566564,
+        "min": -65.34445723872189,
+        "max": -0.06323138419174112
+      },
+      "unknown_unsafe": {
+        "mean": -39.61163987319953,
+        "std": 32.06702997653077,
+        "min": -171.55083388368524,
+        "max": -1.573605616166639
+      }
+    }
+  },
+  "labeling_rules": {
+    "known_unsafe": "velocity > 15 m/s AND min_distance_to_object < 5 m",
+    "unknown_unsafe": "(acceleration > 3 AND num_objects > 10) OR (velocity > 20 AND num_pedestrians > 5)",
+    "unknown_safe": "num_objects > 15 OR velocity > 25 m/s",
+    "nominal": "otherwise"
+  }
+}

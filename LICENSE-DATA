@@ -1,0 +1,23 @@
+Derived data license — Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The derived artifacts in this benchmark — the non-circular `rare_event` labels,
+city metadata, and the base/rich feature tables computed from nuScenes metadata,
+together with the results JSON files — are released under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt these derived artifacts for any purpose,
+provided you give appropriate credit to:
+
+  Mahmoud, A., "When Does Unsupervised Anomaly Detection
+  Surface Safety-Relevant Edge Cases? A Non-Circular, Scene-Disjoint nuScenes
+  Benchmark for SOTIF Triggering-Condition Mining."
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+IMPORTANT — upstream data:
+These artifacts are DERIVED from the nuScenes dataset (Motional / nuTonomy),
+which is distributed under its own terms (non-commercial). This CC BY 4.0
+license applies ONLY to the derived labels, features, and results produced by
+this project. It does NOT grant any rights to nuScenes raw sensor data or
+annotations. To recompute or extend features you must obtain nuScenes directly
+from https://www.nuscenes.org and comply with its license.

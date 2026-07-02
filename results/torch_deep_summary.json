@@ -1,0 +1,50 @@
+{
+  "task": "rare safety-critical road user/hazard detection (non-circular)",
+  "framework": "pytorch 2.2.2",
+  "epochs": 40,
+  "n_features": 26,
+  "protocol_a_pooled": {
+    "Autoencoder (torch)": {
+      "auc": 0.5141290829702754,
+      "ci_low": 0.5066875493912232,
+      "ci_high": 0.5222338235724174
+    },
+    "VAE": {
+      "auc": 0.4918123834844301,
+      "ci_low": 0.48417309601436775,
+      "ci_high": 0.5003964400498366
+    },
+    "RealNVP flow": {
+      "auc": 0.6079040588892403,
+      "ci_low": 0.6003386391803276,
+      "ci_high": 0.6159741519430427
+    },
+    "Deep SVDD": {
+      "auc": 0.5353362718430033,
+      "ci_low": 0.527140231376833,
+      "ci_high": 0.5437118629029182
+    }
+  },
+  "protocol_b_scene_disjoint": {
+    "Autoencoder (torch)": {
+      "auc": 0.4757851855241881,
+      "ci_low": 0.4674744563463632,
+      "ci_high": 0.4839010030956332
+    },
+    "VAE": {
+      "auc": 0.4771789326298112,
+      "ci_low": 0.46877647014398777,
+      "ci_high": 0.4852896793677683
+    },
+    "RealNVP flow": {
+      "auc": 0.5230326193648719,
+      "ci_low": 0.5154190426718808,
+      "ci_high": 0.5312675022122543
+    },
+    "Deep SVDD": {
+      "auc": 0.5021402804935651,
+      "ci_low": 0.4947653024362997,
+      "ci_high": 0.5102917818111492
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "features_supervised": [
+    "velocity",
+    "acceleration",
+    "jerk",
+    "yaw",
+    "num_objects",
+    "num_vehicles",
+    "num_pedestrians",
+    "min_distance_to_object",
+    "time_of_day",
+    "is_night",
+    "has_rain",
+    "has_jaywalker",
+    "has_difficult_lighting",
+    "has_construction",
+    "high_pedestrian_activity",
+    "n_ann",
+    "obj_range_min",
+    "obj_range_mean",
+    "obj_range_std",
+    "obj_frac_within_10m",
+    "obj_frac_within_20m",
+    "obj_area_mean",
+    "obj_area_std",
+    "obj_lidarpts_mean",
+    "obj_frac_moving",
+    "obj_bearing_std"
+  ],
+  "features_unsup": [
+    "velocity",
+    "acceleration",
+    "jerk",
+    "yaw",
+    "num_objects",
+    "num_vehicles",
+    "num_pedestrians",
+    "min_distance_to_object",
+    "time_of_day",
+    "is_night",
+    "has_rain",
+    "has_jaywalker",
+    "has_difficult_lighting",
+    "has_construction",
+    "high_pedestrian_activity"
+  ],
+  "per_category": {
+    "animal": {
+      "n_positive": 604,
+      "supervised_auc": 0.7927376361154995,
+      "unsupervised_knn_auc": 0.5073921040518675
+    },
+    "human.pedestrian.child": {
+      "n_positive": 1110,
+      "supervised_auc": 0.8944076860839143,
+      "unsupervised_knn_auc": 0.7345297733323185
+    },
+    "human.pedestrian.wheelchair": {
+      "n_positive": 497,
+      "supervised_auc": 0.7807453531732449,
+      "unsupervised_knn_auc": 0.6883070964992346
+    },
+    "human.pedestrian.stroller": {
+      "n_positive": 818,
+      "supervised_auc": 0.8406540361425657,
+      "unsupervised_knn_auc": 0.6325232085115259
+    },
+    "human.pedestrian.personal_mobility": {
+      "n_positive": 376,
+      "supervised_auc": 0.8566582203145956,
+      "unsupervised_knn_auc": 0.5518001623060779
+    },
+    "human.pedestrian.police_officer": {
+      "n_positive": 554,
+      "supervised_auc": 0.773564457585652,
+      "unsupervised_knn_auc": 0.6602827962103214
+    },
+    "vehicle.emergency.ambulance": {
+      "n_positive": 49,
+      "supervised_auc": 0.265659492126881,
+      "unsupervised_knn_auc": 0.6548990306459499
+    },
+    "vehicle.emergency.police": {
+      "n_positive": 544,
+      "supervised_auc": 0.7515029415855212,
+      "unsupervised_knn_auc": 0.46849018892004496
+    },
+    "movable_object.debris": {
+      "n_positive": 1769,
+      "supervised_auc": 0.7259856768936186,
+      "unsupervised_knn_auc": 0.6157806380330723
+    }
+  }
+}

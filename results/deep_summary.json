@@ -1,0 +1,129 @@
+{
+  "task": "rare safety-critical road user/hazard detection (non-circular)",
+  "features": [
+    "velocity",
+    "acceleration",
+    "jerk",
+    "yaw",
+    "num_objects",
+    "num_vehicles",
+    "num_pedestrians",
+    "min_distance_to_object",
+    "time_of_day",
+    "is_night",
+    "has_rain",
+    "has_jaywalker",
+    "has_difficult_lighting",
+    "has_construction",
+    "high_pedestrian_activity",
+    "n_ann",
+    "obj_range_min",
+    "obj_range_mean",
+    "obj_range_std",
+    "obj_frac_within_10m",
+    "obj_frac_within_20m",
+    "obj_area_mean",
+    "obj_area_std",
+    "obj_lidarpts_mean",
+    "obj_frac_moving",
+    "obj_bearing_std"
+  ],
+  "n_features": 26,
+  "n_clips": 34149,
+  "n_positive": 5388,
+  "positive_rate": 0.15777914433804796,
+  "protocol_a_pooled": {
+    "One-Class SVM": {
+      "auc": 0.4800206264324109,
+      "ci_low": 0.47171335495046623,
+      "ci_high": 0.4884306726737087
+    },
+    "Isolation Forest": {
+      "auc": 0.5146647677514922,
+      "ci_low": 0.5067477594302423,
+      "ci_high": 0.5231471846662664
+    },
+    "LOF": {
+      "auc": 0.6376956557494918,
+      "ci_low": 0.6295357413788314,
+      "ci_high": 0.6456069316734915
+    },
+    "PCA reconstruction": {
+      "auc": 0.4861080878335127,
+      "ci_low": 0.4781895648693674,
+      "ci_high": 0.49483986055803714
+    },
+    "Mahalanobis": {
+      "auc": 0.4785194803746629,
+      "ci_low": 0.47039166788149583,
+      "ci_high": 0.4873123770835617
+    },
+    "kNN distance": {
+      "auc": 0.7824636321968107,
+      "ci_low": 0.7773167660671025,
+      "ci_high": 0.7875389847083859
+    },
+    "GMM": {
+      "auc": 0.4954320437276547,
+      "ci_low": 0.48756034891243655,
+      "ci_high": 0.5033509932611512
+    },
+    "Autoencoder": {
+      "auc": 0.5271635458569068,
+      "ci_low": 0.5188123653298352,
+      "ci_high": 0.5360625131521342
+    },
+    "Deep SVDD": {
+      "auc": 0.45793552872459603,
+      "ci_low": 0.4498315715171867,
+      "ci_high": 0.46592734168647165
+    }
+  },
+  "protocol_b_scene_disjoint": {
+    "One-Class SVM": {
+      "auc": 0.47145305135762006,
+      "ci_low": 0.46323809495327195,
+      "ci_high": 0.4795433100688258
+    },
+    "Isolation Forest": {
+      "auc": 0.4979095955204331,
+      "ci_low": 0.4900757731652342,
+      "ci_high": 0.5065882269340841
+    },
+    "LOF": {
+      "auc": 0.517948282761546,
+      "ci_low": 0.5100020440481823,
+      "ci_high": 0.5262457595861916
+    },
+    "PCA reconstruction": {
+      "auc": 0.4740435130503763,
+      "ci_low": 0.4660790259830073,
+      "ci_high": 0.4823472401693722
+    },
+    "Mahalanobis": {
+      "auc": 0.4701644962437405,
+      "ci_low": 0.4619836568589723,
+      "ci_high": 0.4788858989843609
+    },
+    "kNN distance": {
+      "auc": 0.48632639622445095,
+      "ci_low": 0.47866808195952754,
+      "ci_high": 0.49381170575554373
+    },
+    "GMM": {
+      "auc": 0.4964677211910554,
+      "ci_low": 0.4891634061564029,
+      "ci_high": 0.5044167280153152
+    },
+    "Autoencoder": {
+      "auc": 0.5005243531366856,
+      "ci_low": 0.49223354384717327,
+      "ci_high": 0.50902985869953
+    },
+    "Deep SVDD": {
+      "auc": 0.4580074743424077,
+      "ci_low": 0.45000839499188633,
+      "ci_high": 0.4663818396972801
+    }
+  }
+}

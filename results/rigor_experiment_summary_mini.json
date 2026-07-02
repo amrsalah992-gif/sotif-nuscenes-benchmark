@@ -1,0 +1,114 @@
+{
+  "protocol_a_pooled_bootstrap": {
+    "One-Class SVM": {
+      "auc": 0.9986652616789602,
+      "ci_low": 0.9954701529596375,
+      "ci_high": 1.0,
+      "n_boot_effective": 1000
+    },
+    "Isolation Forest": {
+      "auc": 0.8744643484369512,
+      "ci_low": 0.7776430842607314,
+      "ci_high": 0.9550110937969386,
+      "n_boot_effective": 1000
+    },
+    "LOF": {
+      "auc": 0.9712680014049877,
+      "ci_low": 0.953517016001803,
+      "ci_high": 0.9851659891598915,
+      "n_boot_effective": 1000
+    },
+    "PCA reconstruction": {
+      "auc": 0.9498419388830348,
+      "ci_low": 0.9287327737853376,
+      "ci_high": 0.9685832296866993,
+      "n_boot_effective": 1000
+    },
+    "Mahalanobis": {
+      "auc": 0.9865121180189673,
+      "ci_low": 0.9763602641834184,
+      "ci_high": 0.9940416592168783,
+      "n_boot_effective": 1000
+    },
+    "kNN distance": {
+      "auc": 0.9874253600280998,
+      "ci_low": 0.9756585248477937,
+      "ci_high": 0.9957756851565422,
+      "n_boot_effective": 1000
+    }
+  },
+  "curated_vs_uncurated": {
+    "n_curated": 39,
+    "n_uncurated": 39,
+    "curated_nominal_only_auc": 0.9986652616789602,
+    "uncurated_random_mixed_auc_mean": 0.25931858096241656,
+    "uncurated_random_mixed_auc_std": 0.06508678300816931
+  },
+  "protocol_b_leave_one_scene_out": {
+    "One-Class SVM": {
+      "auc": 0.8850368809272918,
+      "ci_low": 0.8309877183994823,
+      "ci_high": 0.9320614193340947,
+      "n_boot_effective": 1000
+    },
+    "Isolation Forest": {
+      "auc": 0.676923076923077,
+      "ci_low": 0.5969858324284342,
+      "ci_high": 0.7482102431324233,
+      "n_boot_effective": 1000
+    },
+    "LOF": {
+      "auc": 0.9277836318932209,
+      "ci_low": 0.8959495389179251,
+      "ci_high": 0.9565777777777779,
+      "n_boot_effective": 1000
+    },
+    "PCA reconstruction": {
+      "auc": 0.42852125043905864,
+      "ci_low": 0.36669827889005974,
+      "ci_high": 0.49949449004928087,
+      "n_boot_effective": 1000
+    },
+    "Mahalanobis": {
+      "auc": 0.07755532139093783,
+      "ci_low": 0.04831656458129344,
+      "ci_high": 0.10973925986411495,
+      "n_boot_effective": 1000
+    },
+    "kNN distance": {
+      "auc": 0.8918861959957851,
+      "ci_low": 0.8432575441798812,
+      "ci_high": 0.9312450774256532,
+      "n_boot_effective": 1000
+    }
+  },
+  "protocol_b_per_scene_ocsvm_auc": {
+    "n_scenes_scored": 4,
+    "mean": 0.7918213806371701,
+    "std": 0.2287147170974278,
+    "min": 0.41507177033492826,
+    "max": 1.0,
+    "frac_below_0.7": 0.25
+  },
+  "nominal_scene_distribution": {
+    "scene-0757": 22,
+    "scene-0796": 13,
+    "scene-1094": 3,
+    "scene-1077": 1
+  },
+  "protocol_c_synthetic_transfer_alignment": {
+    "nominal_mean_score": -0.3559965047990599,
+    "nominal_flagged_rate": 0.20512820512820512,
+    "synthetic_mean_score_unaligned": -0.040442753072836284,
+    "synthetic_mean_score_aligned": -0.303882233479778,
+    "synthetic_flagged_rate_unaligned": 1.0,
+    "synthetic_flagged_rate_aligned": 0.496,
+    "domain_gap_auc_unaligned": 1.0,
+    "domain_gap_auc_aligned": 0.6521025641025641
+  },
+  "notes": {
+    "protocol_a": "Naive pooled scoring; train/test share scenes -> optimistic.",
+    "protocol_b": "Scene-disjoint; each clip scored by model blind to its scene.",
+    "protocol_c": "First/second-moment feature alignment for synthetic transfer."
+  }
+}

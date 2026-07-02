@@ -1,0 +1,21 @@
+# Python
+.venv/
+.venv_torch/
+__pycache__/
+*.pyc
+.Python
+
+# OS / editor
+.DS_Store
+*.swp
+
+# nuScenes raw sensor data (not redistributed)
+data/nuscenes/v1.0-trainval/
+data/nuscenes/v1.0-mini/
+data/nuscenes/sweeps/
+data/nuscenes/samples/
+data/nuscenes/maps/
+
+# Legacy / local-only (not part of benchmark release)
+data/processed/nuscenes_features.csv
+data/processed/nuscenes_features_mini.csv

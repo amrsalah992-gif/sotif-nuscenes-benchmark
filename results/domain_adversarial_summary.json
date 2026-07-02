@@ -1,0 +1,15 @@
+{
+  "framework": "pytorch 2.2.2",
+  "epochs": 40,
+  "n_splits": 5,
+  "results": {
+    "plain_ae": {
+      "rare_event_auc_scene_disjoint": 0.4759726868131948,
+      "latent_city_probe_auc": 0.9768394677340518
+    },
+    "domain_adversarial_ae": {
+      "rare_event_auc_scene_disjoint": 0.45903614051208247,
+      "latent_city_probe_auc": 0.6538632102183568
+    }
+  }
+}
